@@ -1,0 +1,45 @@
+{
+    "name": "0419chengjinhong",
+    "version": "1.0.0",
+    "description": "",
+    "main": "01.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "0419chengjinhong@1.0.0",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.5.0",
+    "dist": {
+        "integrity": "sha512-iI7pj/0jSdz87C71Zt5Vl27o3hihU2mQ6wdoy9Zwlt8hpRX/eA4fkNxBzCrwJeSnFfsVDngfcsU115rFUNdt3g==",
+        "shasum": "11bd59919ca1aca96486782b1bb59e23b4fe089a",
+        "tarball": "https://registry.npmjs.org/0419chengjinhong/-/0419chengjinhong-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 243,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCDx8nBNzx+Xlckk7hJhrN4uVW9Zw6Wy5o7LoBM8rCzWgIhAJgqJ3MW/jmRIb/7q6AouLyYz7yAHm3DbwpABM/Qbz9o"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiXlrfACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpsIQ//elxBLt7sz+CXRRfHGj6Oyy+fH/+9AX4xj1So1JPGLahhNMkz\r\nLCmMQA6o8m3fu/I+ohvzzQZ7BtZL0mNCRV2EW6pMmdl/sbeoe5gEIIDJjqUJ\r\ngvNy9UkYtouE0DDyh6OMGtRDy2UeMEgwvfh0Mwzbp9XVPR1OzNDPnkl2ayPM\r\nWmI1dPPA+OE97oT1rtzwCQfmt8BKDR/d72XeYF9KflecGdOAIRkfKhqpmEAw\r\ntkGv9H/Glai2uFuRDSguAlnNAFQ7qEc6BasLPmuTksOgF3bAmUplt6xPeQEn\r\nU31Lh+wzLGyTu7EHNPGJaG8VlrzX8S43tK7kM2aZzxSo+3RbTd0K+SUhIKED\r\n7mQ2+/hnLELe8f/QUd2C0Kxv9A2+bDrcHUuf1nmVBFZhm50GhUvPZ9905NY4\r\nVjL1swyNe8algy2t+fgcK15a0IRLAC5CFVisBbRUXxx5052vJmr+AzD3aXix\r\nh6jB3UsihnOUBZMRS51Zuwe108kpfrhfGp2InJKL0JNCErcRPwJJ+/atZWvf\r\n6IRt+Mzwdlk4jVJyEBnRDeZm6uJ2Jd2KT2jZ/RAuLntdJ6BhmoczJU8Mrpkm\r\nijzKTZuEDFSu9fSFXCIuoRdXDUjYRAwC8kcEF4hVlSFLA8brHuVUy6qXZKnH\r\nN4BIdnNFDC9uxENJkGfalKQCp7eVrs3OREc=\r\n=jYMT\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "liujinhong",
+        "email": "2472818761@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liujinhong",
+            "email": "2472818761@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0419chengjinhong_1.0.0_1650350815357_0.9402525008868212"
+    },
+    "_hasShrinkwrap": false
+}

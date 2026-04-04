@@ -1,0 +1,43 @@
+{
+    "name": "04-cumt_xh_ztc",
+    "version": "2.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "04-cumt_xh_ztc@2.0.0",
+    "_nodeVersion": "22.15.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-CUFlz68g99cLmMPfERPMNxvCh7eA9Szd4Kt0ckV7F6rrjOcO2QEKSwpIUWgUxqK925W3B+0lJMbfdu+L+/Jt/Q==",
+        "shasum": "1a4dc4f7ee17b2af50314c63b88f4dda5fc9511b",
+        "tarball": "https://registry.npmjs.org/04-cumt_xh_ztc/-/04-cumt_xh_ztc-2.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 362,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIBaaEcnOUxZ/naCqTwQbQvqJqYwCul+AZPUDnZsafHJrAiB64PCiyaN3D7c3otCCF6dOGP3qtmwQ+g5TRIV7MyF6Pw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ztc1101",
+        "email": "1849416393@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ztc1101",
+            "email": "1849416393@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/04-cumt_xh_ztc_2.0.0_1747811062533_0.22747444145816242"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,48 @@
+{
+    "name": "033--customl",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "033--customl@1.0.1",
+    "_nodeVersion": "14.15.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-Vd3haRF6JIdW5hSwe95c8Nu/D7LShuZMV7bdYJ/HEpY/Q9XhtIsuRaSGDY6FlHBQlJSOE3+IZorpC97Q9PA3NA==",
+        "shasum": "8fbd0b541307fbd78d9b80a499d4ba565fc762be",
+        "tarball": "https://registry.npmjs.org/033--customl/-/033--customl-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 420,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgO2MiCRA9TVsSAnZWagAAHbAP/14r7d6XGFr/yanLF6UG\ngjPEB0DPt1cKR+4mImAJS4xCQLJ7XHaAvJli4+zbb9OTaZ/Q3y3mfeHPE4sO\nzRT76egRV+g28ckrbGmSZdQSpc9wkzHGlTt10dI9T7vpkFkUJCgNRf+iiTAJ\n/SX1sUDnKymVSorNMSo0OkX6yVDyp4fcccjXf9mCFx8lqvOx2JUuBKKVOB3j\ny9LrsqTNayKTY0U2u0teTsRPfKw9+n227UK286OT7v57WRIWIgf94E0kOQg8\nmPdUtR9V0/10H5pp7jGcFMRFVw8cF1Qy6Og4iVWwqoWqJ+ReGIOU4EOl+cv4\nZ6gxCbsDhw9WM98dfEl77/Ai5a8+3dVQ0eBEUKh6jKP6DVtRjTVKRLmS2MiF\n2PgAU/18VW9e1/2HZpiysBonIH9Qk7NmLJYIrgLGlB5ZNgmFi2CA+tpeH7oi\n+/o6Wtkme8aQOkC5kVWZaNIeEEDnBIJYUScOGLCG6lXA243GLahvapxVwZhR\nS84eOdU1sfn5Nbbnjk63PgWC82hBaxyvbeBKHYOXe0jjW9RGDn3a4P/53GAZ\nFHvu9nsAreX64kO4+cNzZtjyJHJQrylghr/zd8M4h+iEOs8arrcjE3qYXMwD\nGdum/iF+gHcuxCBQi1ll4M7cpw4IaSbI9C3sNJzCCl/ot4mti+yqG5fpae5F\nfQRe\r\n=Tood\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFo3ci8B/OQEl/rMFBLMsHTkoeGWCRabg4/6NWnkblWGAiEAkqPvB6iYXh9B5+5EEBt7tfyOTyxUUVeijGjnjNIsyok="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zh-lang",
+        "email": "1098913053@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zh-lang",
+            "email": "1098913053@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/033--customl_1.0.1_1614504738216_0.040859708868299816"
+    },
+    "_hasShrinkwrap": false
+}

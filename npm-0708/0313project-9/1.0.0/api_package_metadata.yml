@@ -1,0 +1,53 @@
+{
+    "name": "0313project-9",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "0313project-9": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^10.1.4"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0313project-9@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-Ha5V5Vc2orCBAlnV6FqEMKlDPQtn8IZ1DG/D3uKmUVlihWrv2+x9UuDUG5HIGsUi43A/lBPdKkQTzJJqzf5Blg==",
+        "shasum": "d0bc340df010a71ef49c1f1d3fab47ec29648635",
+        "tarball": "https://registry.npmjs.org/0313project-9/-/0313project-9-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 20610,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDdK0p57mLdHXmRIGJ3s1d8tQHDala4Rw7Kkk4ckOBo7gIhAIEtqOKbfDAQozCdac1WAeZjUhDiEBobf3blgD1sqaLd"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m.aliasif12",
+        "email": "alisilat125@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m.aliasif12",
+            "email": "alisilat125@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0313project-9_1.0.0_1722541327629_0.7927502390100565"
+    },
+    "_hasShrinkwrap": false
+}

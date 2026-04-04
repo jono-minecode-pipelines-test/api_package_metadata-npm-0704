@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-ofitsialnyi-mobilnyi-sait-vkhod-v-lichnyi-i0iw6oxze",
+    "version": "1.0.0",
+    "description": "1xbet-ofitsialnyi-mobilnyi-sait-vkhod-v-lichnyi-i0iw6oxze",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-ofitsialnyi-mobilnyi-sait-vkhod-v-lichnyi-i0iw6oxze@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-EieK3EPqAi8GkWh+7fdnw2dIp7WLOjG7csIEOwVwaHqoJxJ7EONUfhXzAPBsWW5iZjA/hSWTtZSxG6TfGrfLZA==",
+        "shasum": "a67049b2ec80a82ce7054b8e5d8718a0e42d1f19",
+        "tarball": "https://registry.npmjs.org/1xbet-ofitsialnyi-mobilnyi-sait-vkhod-v-lichnyi-i0iw6oxze/-/1xbet-ofitsialnyi-mobilnyi-sait-vkhod-v-lichnyi-i0iw6oxze-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 7581,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCwNDkMtoiZUd6VbaMy3jqW/yLWmMXA9M/w7oPzrnpn1wIhAJMQBvaeLO3eju88uNxjB7FsGLtxIz/XBzuBZX+M5iHf"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxAsACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpicQ//XycwxK/v1mRXvhG+fc09mzEbdUu7i0lV914brL3d0yrbGUD5\r\n/lBcLa2a/hhFn/3nnhl8noeUHmmwup/wF2nn40CpgNhQmMTOxJS/mhNBk+k5\r\ngHNlPPuFxThLu0iC9SxCOJkyG09apbBvVzm19uRSOE+Pz+T3Bp4H/jaKo7Sx\r\ntt4nj7ZsW+/NAj5i2Y7cwFf8Sn8tZKZhSz2LyaCTkmHM381SnlEIwAnXLyu/\r\nsSjwf2uefVQxfmjTpdpB531DlTjRBNDRVNLhtP7uv0JZ4g5GNIx3dr6x6oeJ\r\nww0ytfVJDPYCugWRGYSMGPhtVSn9mS1orG0XYG80DZH42yylz/CrBAxpY6gH\r\nbe9t44c6iw64pqsOXDE8evmO4u7+r+aNTzpMc7TcdrXsx/kaFmNovVGIBfr4\r\nGjYAb1Z0hbPThHuX8dq8v3BVrgXJ7bWL3U1+LNtJsOoX8eaSXBYJ6IffYmNj\r\nqC7nt918NgFGCl+uI9Sr5oygD91g5a3tk9a4W88iVFRyVBsd9MmtiQ9UTqtk\r\n6lL/sQkKcAMD4M2g03VkuYBuxy8DTfmBLJbsbcB9DhRadCCcMpCGa1REO93S\r\n++6is80JahJK8hglbv4lnRR9OC97Mc+5Harwzth0X4toZyoQUtJBG5qzyJUl\r\nHcHQepz9AkZSHcg+yAT1bbDWsUXpFIa3TXU=\r\n=k7lm\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "eeymketpncuf",
+        "email": "eeymketpncuf@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "eeymketpncuf",
+            "email": "eeymketpncuf@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-ofitsialnyi-mobilnyi-sait-vkhod-v-lichnyi-i0iw6oxze_1.0.0_1682116651860_0.9473536410636603"
+    },
+    "_hasShrinkwrap": false
+}

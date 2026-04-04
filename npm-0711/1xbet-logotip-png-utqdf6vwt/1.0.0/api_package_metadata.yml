@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-logotip-png-utqdf6vwt",
+    "version": "1.0.0",
+    "description": "1xbet-logotip-png-utqdf6vwt",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-logotip-png-utqdf6vwt@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-nFfKSaUdRO7ihlRBxiq+YETr5fAyFC6I15mAONxdzEU8o5Erb166YQDKH7YuuTXYBkZTzKEZTr1a9b9nvZ7QZQ==",
+        "shasum": "494d3f37adea9254e705988d66f24b8f68ff6396",
+        "tarball": "https://registry.npmjs.org/1xbet-logotip-png-utqdf6vwt/-/1xbet-logotip-png-utqdf6vwt-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 7670,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCAHAGNIvISLplsp86jemjH1xvp0P6UsBOptRizgW3H+wIgXh5EYaT6SARLLv2Q9D+uQXbMwdAfV08kd9hVZa2VE7o="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxAeACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoKuhAAm9Thgw4sQBJauStpl/nY/L/bBhHXe2NRQB7tZPiW5RZHUt4c\r\nc3Gs+aJin7hLN0W782zoBoLU/if0ZliWxvvs3pDDFYAt6YGLwVUMrJ+obVNJ\r\nexaXZomQnvYANDOqWsPZlMTb55WyrjmOYf+aQ+GOnz2skzMSSfZjFmRdYncP\r\nDa+FxalLSvisRQljl+NKZNhs/lqpej7Ae052J1hVCO2nw0jmTRzL8vBQBqtm\r\nwjo+CiWjDQLaNi15sOWg7J9qa8PHoKmqtX5ujJj5nX3PODcz3B0OLIqgqPZz\r\n8080w1j13MIHtxyy7kpai8aNelK/ZxUm946lMCUmikkzGwH8lQlZamR8NY7m\r\nsCRggPZyCEL2tIFJSCkPZPXU04cHm/Z8X/L9SwvshDit4Dtyw/7aJKFanV6s\r\nMbdxursZHxN1jwuBIjd1qW2zn/ek/S6g4AIIXOvADQkIcpMtjKv4BudZYOyD\r\nYFDMUXwd3Vadxi4Szq+8/EWN5kDhXCVoq9ovuOgbVMAEzsYiWwT2cGgDk043\r\n9xraYOCF8OEzkpxXu9YBBxrWnxVhMFJGp4XesDEYM7yDAAAPpT5BSjugV5hx\r\n/XmtBrt445hTnaCEzxXLJfyjM1GCKn/vUebwtBs1mNu8/4IQAo5FHSud5loZ\r\nMjw4zuV4yz1Dq9U3XVux/RP50fGWUUIHAA8=\r\n=SYCz\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "unougnykcgjh",
+        "email": "unougnykcgjh@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "unougnykcgjh",
+            "email": "unougnykcgjh@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-logotip-png-utqdf6vwt_1.0.0_1682116638637_0.09694150651402977"
+    },
+    "_hasShrinkwrap": false
+}

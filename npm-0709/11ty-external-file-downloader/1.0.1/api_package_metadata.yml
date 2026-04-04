@@ -1,0 +1,57 @@
+{
+    "name": "11ty-external-file-downloader",
+    "version": "1.0.1",
+    "description": "## Usage ### Install `npm i 11ty-external-file-downloader`",
+    "keywords": [
+        "11ty",
+        "eleventy"
+    ],
+    "homepage": "https://github.com/ZacharyCrespin/11ty-external-file-downloader#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ZacharyCrespin/11ty-external-file-downloader.git"
+    },
+    "bugs": {
+        "url": "https://github.com/ZacharyCrespin/11ty-external-file-downloader/issues"
+    },
+    "main": "index.js",
+    "author": {
+        "name": "Zachary Crespin",
+        "email": "contact@zacharyc.site",
+        "url": "https://zacharyc.site"
+    },
+    "license": "GPL-3.0-or-later",
+    "gitHead": "c1e7ddafb1e41a49627401bda0fa756a00345c9f",
+    "_id": "11ty-external-file-downloader@1.0.1",
+    "_nodeVersion": "19.9.0",
+    "_npmVersion": "9.6.3",
+    "dist": {
+        "integrity": "sha512-PP/WWQH/CjnqChcnzf3EIrdd3fnaWkh7MxbnD/ODIvKD2dCcASUpWWAndTbu+jiNVmzQAFj7YHrtFt/V3TuhAg==",
+        "shasum": "4f7fc5848b4bb7df7188a6df570bf82eebcfdbb0",
+        "tarball": "https://registry.npmjs.org/11ty-external-file-downloader/-/11ty-external-file-downloader-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 37625,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEe9khFtOk3Euddsu6eJBo5JW5fcYK3CHv7EJOFc4aV2AiEAsthOxoeTFXf7iaoW1eKKzQAz7a2UpOt+NQvztIT6Nqs="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zacharycrespin",
+        "email": "zachary.lights@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zacharycrespin",
+            "email": "zachary.lights@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11ty-external-file-downloader_1.0.1_1683665576224_0.12529051335161956"
+    },
+    "_hasShrinkwrap": false
+}

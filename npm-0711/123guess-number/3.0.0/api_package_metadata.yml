@@ -1,0 +1,55 @@
+{
+    "name": "123guess-number",
+    "version": "3.0.0",
+    "description": "number guessing with typescript",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "123guess-number": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "shahmeer ali"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123guess-number@3.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-nMOfthqRhev+Bx2YbfofyzwfRIySuAcLFjHjQJgEcSzcKGk0P7tp/G4MSl50SZaXKq2Dt28thzXjWLCv+439RQ==",
+        "shasum": "85605d842acb6a66a91e190e3f3f683c9e51b3d9",
+        "tarball": "https://registry.npmjs.org/123guess-number/-/123guess-number-3.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13764,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDuq+1MLI9C8u+RUjG/KQmCRYnIjW7dirVVXAkKGhnZSQIgV8c+Ye+oXmqKvlYo+jQF4taRtSDnwoI8SRgjv0n+Xuk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shahmeerali2002",
+        "email": "problemssolve196@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shahmeerali2002",
+            "email": "problemssolve196@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123guess-number_3.0.0_1711223143682_0.5548853020164368"
+    },
+    "_hasShrinkwrap": false
+}

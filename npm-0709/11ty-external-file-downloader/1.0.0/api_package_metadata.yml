@@ -1,0 +1,48 @@
+{
+    "name": "11ty-external-file-downloader",
+    "version": "1.0.0",
+    "description": "## Usage ### Install `npm i 11ty-external-file-downloader`",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Zachary Crespin",
+        "email": "contact@zacharyc.site",
+        "url": "https://zacharyc.site"
+    },
+    "license": "GPL-3.0-or-later",
+    "_id": "11ty-external-file-downloader@1.0.0",
+    "_nodeVersion": "18.14.2",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-TuMsTzOU37pLucZ+DTAhws7boY5zhuPIPw+tdejV8dvlk4057ifoY6UTlM9GbV0I+JpjzBofe0IOFGlF0OslkQ==",
+        "shasum": "a3ad70d397bffe8a6dc626e1c2457e70f70594fa",
+        "tarball": "https://registry.npmjs.org/11ty-external-file-downloader/-/11ty-external-file-downloader-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 37279,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHpPNiTFmwEox6U1Tz3aHS4FPfo+DQcdkw2bySJD4dEKAiBdvjDUESHGqxz1FlBKJXzg5R1iAVKc1NrzW0KHapYMgA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zacharycrespin",
+        "email": "zachary.lights@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zacharycrespin",
+            "email": "zachary.lights@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11ty-external-file-downloader_1.0.0_1683344078172_0.08645730706813182"
+    },
+    "_hasShrinkwrap": false
+}

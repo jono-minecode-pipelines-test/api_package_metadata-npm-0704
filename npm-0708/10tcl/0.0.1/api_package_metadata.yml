@@ -1,0 +1,50 @@
+{
+    "name": "10tcl",
+    "description": "CRUD over express and mongodb",
+    "version": "0.0.1",
+    "author": {
+        "name": "Fernando Becker",
+        "email": "fernandobbecker@gmail.com"
+    },
+    "dependencies": {
+        "express": "3.0",
+        "mongoskin": "0.3.6",
+        "mustache": "*",
+        "jade": "*",
+        "sugar": "1.3.0"
+    },
+    "keywords": [
+        "10tcl",
+        "tentacle",
+        "web",
+        "app",
+        "crud"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/superpeixeboi/10tcl.git"
+    },
+    "main": "index",
+    "engines": {
+        "node": "*"
+    },
+    "_id": "10tcl@0.0.1",
+    "dist": {
+        "shasum": "17eb35d7273abcdbb5dc8d3b714e2569d1ce7027",
+        "tarball": "https://registry.npmjs.org/10tcl/-/10tcl-0.0.1.tgz",
+        "integrity": "sha512-wDWgTuWHK9Ld3w/d7qi1svgzAPypnMtc/2UOwFAN3I9uDnPuGIF3dCfFUJM4l8kOnzoNIrYfFyscXxat3sWg8Q==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGMsL90W9KSRqwklAP7yS4bjJvG7yjIO+nMcrHa1OZmaAiEA9W+ACzm2QveMKgW33eP41MIX8EkylthtE7c+Q5zCyfo="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "fernandobecker",
+            "email": "fernandobbecker@gmail.com"
+        }
+    ],
+    "deprecated": "bad ideas, bad implementation, shutting this down, starting a new one"
+}

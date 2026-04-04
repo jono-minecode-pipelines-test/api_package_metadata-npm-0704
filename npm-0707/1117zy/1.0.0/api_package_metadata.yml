@@ -1,0 +1,47 @@
+{
+    "name": "1117zy",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "promise_fsm": "^1.0.0"
+    },
+    "_id": "1117zy@1.0.0",
+    "_nodeVersion": "14.15.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-vC7LmX7dE7mgwYT7mqi8OA1xa0zlHeb/3SwhsSGy9ui8veHmg8u2AoyOvXsXM9J0oeJsVYuu/EdZyh2CMqNIRg==",
+        "shasum": "12d54f3eec6ac3c1fb03ee85b8b6e142ee717434",
+        "tarball": "https://registry.npmjs.org/1117zy/-/1117zy-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 576,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfs72xCRA9TVsSAnZWagAAE6UP/j/NIjdT01q61V4989Y1\nYlYR8Ae0fRL1pJKBtSbWbr8bhOOkc9cKc/HOeDtQTGXMtxN0ddigbBT3qaQX\ngt56HkEMqeHQASgQlt8VRruSY890mv7jxiBirWI9Epmui34n/N17m+odD7hC\n27qfBgbiheUUNIpZvVeRhdZhuprJ5qGa6brcz03SUuacVgdu1Z7y2SCPZqCZ\nDZIXRKqDmlX92q1NM8K5zXUwOHRvhGJ2iJAhg1si2Z6q9mxMWAiBJ8Cv4ACL\nONM/bQoL8K+X195TArIyo5XWFA/zL0J2B0O+/7NN6UarohvDkB+Pewdnmzrn\n7bpCVcHx3DDuqakRXfey+vsbmnQpRGTq0eY2VHWe0g1XTGa1HHXB6EK9ugbx\nJRd+mg3nz8ZAzY4LXc0f8fupA26g+IAovux1cyCMCMfV0T3/kch21P8lbq9l\n2ncf68FPWgMYcESw5QUF/YA6FR6BmP+U9uAc/PTX/CF6RCUFXoP+mWoSSJuD\n5m04nlMRwpdCVRjWwPhl6x0HFOJWjP17B5xdykqFFK6fPaUhyx8EuXzZvRkX\n2X/QXjLRAzL/HRdNCv6wmW6wNlAIfKIhbCpJfUd2Pn4H8AWchInbtc74pw1w\nCT8lt7Ls/XLEBj2guRHXJXCYlBtgeB8xayD44Xf8VRsokC98Ksn+JSmJm2xp\nAT/i\r\n=Xlir\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHS6p302uOHIv2pSNHVDBXJqWuor6+m7xmofGG3LI1ZRAiBnpPjp/7rtSV3X0JKFiwYnMmzHspfkv+5dMPVQ1LaITg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xiaozhanzs",
+        "email": "1462975593@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xiaozhanzs",
+            "email": "1462975593@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1117zy_1.0.0_1605615025444_0.9462276421029083"
+    },
+    "_hasShrinkwrap": false
+}

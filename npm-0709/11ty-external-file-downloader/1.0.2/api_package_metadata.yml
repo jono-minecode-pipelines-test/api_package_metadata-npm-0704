@@ -1,0 +1,60 @@
+{
+    "name": "11ty-external-file-downloader",
+    "version": "1.0.2",
+    "description": "`npm i 11ty-external-file-downloader`",
+    "keywords": [
+        "11ty",
+        "eleventy"
+    ],
+    "homepage": "https://github.com/ZacharyCrespin/11ty-external-file-downloader#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ZacharyCrespin/11ty-external-file-downloader.git"
+    },
+    "bugs": {
+        "url": "https://github.com/ZacharyCrespin/11ty-external-file-downloader/issues"
+    },
+    "main": "index.js",
+    "author": {
+        "name": "Zachary Crespin",
+        "email": "contact@zacharyc.site",
+        "url": "https://zacharyc.site"
+    },
+    "license": "GPL-3.0-or-later",
+    "dependencies": {
+        "node-fetch": "^3.3.1"
+    },
+    "gitHead": "9600b95c0722901d258e66b385d735b45ffe97a8",
+    "_id": "11ty-external-file-downloader@1.0.2",
+    "_nodeVersion": "18.14.2",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-aO94D0BAR855NO7OeKE17xLd7rn8uyy+YC0621Jrf6LIJyhTYzKMXbgrTU/Y/St1W92n85MZOy4HYBzRQ4Z2+g==",
+        "shasum": "67c62fa6a816d3e0d074ed8484dc42c5dc053320",
+        "tarball": "https://registry.npmjs.org/11ty-external-file-downloader/-/11ty-external-file-downloader-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 37780,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCvsucpaoV/92j1ChOQDBl7mEBq1ozxOkyUZCBuvKjI9gIhALCFsOKL7XmIBpna0k/9I72TWuRhayuJqyGigdPW+R1W"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zacharycrespin",
+        "email": "zachary.lights@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zacharycrespin",
+            "email": "zachary.lights@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11ty-external-file-downloader_1.0.2_1686069027640_0.6746112503404109"
+    },
+    "_hasShrinkwrap": false
+}

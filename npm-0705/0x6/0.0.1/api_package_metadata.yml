@@ -1,0 +1,65 @@
+{
+    "name": "0x6",
+    "version": "0.0.1",
+    "keywords": [
+        "0x6",
+        "0x1",
+        "framework",
+        "bun",
+        "typescript",
+        "javascript"
+    ],
+    "author": {
+        "name": "TriexDev"
+    },
+    "license": "SEE LICENSE IN LICENSE",
+    "_id": "0x6@0.0.1",
+    "maintainers": [
+        {
+            "name": "triex",
+            "email": "hi@triex.dev"
+        }
+    ],
+    "homepage": "https://github.com/Triex/0x1",
+    "bugs": {
+        "url": "https://github.com/Triex/0x1/issues"
+    },
+    "dist": {
+        "shasum": "d79825e5e2109c27b046952393453ce7972bfe2d",
+        "tarball": "https://registry.npmjs.org/0x6/-/0x6-0.0.1.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-Uo8b6MrU9Uo/VxFUhmmNacAV3UEmUMcuEXVelImuCvNzGI6V9v1jm206xZvFvX3HXyl7AGO2I1k21XEW9KE5bg==",
+        "signatures": [
+            {
+                "sig": "MEUCIQDIr7TtAOEf3NMd6KDCGcnIYZUKtzhNoCln7Wbr3G+TfwIgaH+THxlgou0ebpXt41i6rPPlk6LLUQ7XwvADxgF8klo=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 3717
+    },
+    "main": "index.js",
+    "type": "module",
+    "engines": {
+        "bun": ">=1.0.0"
+    },
+    "scripts": {
+        "test": "echo \"This is a placeholder package for the 0x framework family.\""
+    },
+    "_npmUser": {
+        "name": "triex",
+        "email": "hi@triex.dev"
+    },
+    "repository": {
+        "url": "git+https://github.com/Triex/0x1.git",
+        "type": "git"
+    },
+    "_npmVersion": "10.9.2",
+    "description": "0x6: Reserved namespace for the 0x framework family. See 0x1 for the active framework.",
+    "directories": {},
+    "_nodeVersion": "23.9.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0x6_0.0.1_1747561593582_0.247113723317814",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "name": "0kwuts",
+    "version": "3.1.0",
+    "description": "0kwuts",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "donaldturner5818"
+    },
+    "license": "ISC",
+    "_id": "0kwuts@3.1.0",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-0wmxYkWHKvHV3VfAPdTgjhs7UHraH3ZPEl72OACPJk/s/vbCSh/XahJOI2H1cHK2emK350TAje/jG7QS5wfpbw==",
+        "shasum": "7ee9ff9fce4e59ef79816d9bd94f9d9ff9c3c471",
+        "tarball": "https://registry.npmjs.org/0kwuts/-/0kwuts-3.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 845,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCYQRgiLSrbbTG2C2gWcedzprTblxAEmSEW5yqbTt8MeAIgfKmhQZzuez+6SXV2zEUJALKt8KiQ+KFAwWGpe77dT4c="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "donaldturner5818",
+        "email": "donaldturner5818@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "donaldturner5818",
+            "email": "donaldturner5818@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0kwuts_3.1.0_1683490716689_0.45135468455420535"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,48 @@
+{
+    "name": "03-customcxb",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-customcxb@1.0.0",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "6.14.11",
+    "dist": {
+        "integrity": "sha512-3FvInXyBQwhbr1J/TmYHf7qgdVtC5PH6Dvjz0tq8Z4ecmZk4PKBTiAfjR61wLFusCxfIsFH1T1PZN6Xn0jLgpw==",
+        "shasum": "f68d3865003a9d0f868bf5a26b2916d44be4f5a3",
+        "tarball": "https://registry.npmjs.org/03-customcxb/-/03-customcxb-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 478,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJiCl9oCRA9TVsSAnZWagAAFuoP/j0U8B1YKAgnrP6miT54\n77z43tfVr0zy3SkpqccHaPBOdFOp1mKXD2HKhreCRN0AS8XwgdSc0DZciU20\nKmAazkuET3eAQz+u+nf/6sS6XfwY5r+wszAJ0qPRVJduqV/xLP0LhhBqGSL+\nBk2+jC1yAAKlZ+eFB9onnLl3cG6oGr2UwZPMEM49SVphZIIRGEbPhKs7o+fX\n2Bcy7Jrv1udMf0Qo4845at/LXucl7s2nnalDkrAtLrKwIZjlhvh7eT2gYlXq\nputExpv1A2e3uZAhtnqiqMuAWipdB/UsnKp0Q6++2eQ2Pwy3nRFr44Q1u35K\nYmGxn4PQ1f28AJlmPiTTvQemzYX/DPLDl7Z15DV8I5zc12TQr/ULKTcCJ1Da\nRHEe1CXON1EU2w4EZLg0PF2pHkijrgHIXWsBvN6O9OUGoO/eqJ1XP2n76go9\ndacoG0+cGgHS9/hUCWQ8nQjvf9jvGOHLzYFWaJU+AQHfUD9rnjhEuWlW9Ink\nWxbv6GJvnhSAqwYZvFqxxquK9x89FlXcPnNJg6K4e4rU+XFGoPkzRWHRWQvo\nDDbq0zncSdcYvNyUgO3b8YEpyYNk/YbunZdxv3/USGiBxzr6Peqe0BWDC6r/\nO4eA8SILhV70PPPM1esKOivL6kUxTIrd37LJP/vOSm7lGxHgH8w53EoZEupm\n7LJr\r\n=ZJu/\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC3vuIhEOtcVaOwIjcbFhY2bp6+EARFS0gxplRNVoDOygIhAO5nCbnxKcGAcpgPZBiYa/xr1OZf9aEBAsUx6SCCe9zW"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "caixiaobo0722",
+        "email": "2181497116@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "caixiaobo0722",
+            "email": "2181497116@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-customcxb_1.0.0_1644846952282_0.30464438511395975"
+    },
+    "_hasShrinkwrap": false
+}

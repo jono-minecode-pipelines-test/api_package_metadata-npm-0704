@@ -1,0 +1,54 @@
+{
+    "name": "01-rubab_calculator",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "01-rubab_calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.11"
+    },
+    "_id": "01-rubab_calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-JLJPP0973ZJjodA6JOmLhh/p1OKwRY7fN0GRiMKX3D2MNxv+60A5BluD2gCHLmRGTAWvDsyaBSNamw1D2mqR/A==",
+        "shasum": "c1a330f800dbfccb7d015f63455ac37ddd812665",
+        "tarball": "https://registry.npmjs.org/01-rubab_calculator/-/01-rubab_calculator-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 14578,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCPlNGyeTMAYX0F1xU6ox7BxOFvGBLye3ImxgpLm6SsUQIhAMQeZdrlnFfCkn4vjYhKgNQaAXZqnaykPdPPyCtOBUQf"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rubab_sajid56",
+        "email": "sajidrubab36@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rubab_sajid56",
+            "email": "sajidrubab36@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-rubab_calculator_1.0.0_1715405004770_0.10391661302089461"
+    },
+    "_hasShrinkwrap": false
+}

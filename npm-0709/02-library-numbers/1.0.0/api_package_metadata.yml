@@ -1,0 +1,44 @@
+{
+    "name": "02-library-numbers",
+    "version": "1.0.0",
+    "main": "index.js",
+    "license": "MIT",
+    "devDependencies": {
+        "lodash": "^4.17.21",
+        "webpack": "^5.89.0",
+        "webpack-cli": "^5.1.4"
+    },
+    "_id": "02-library-numbers@1.0.0",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-fuRyjTHj0C+pDy2NGGVANIQAzoGOYcyDWaCF8bIWTpgppBusxhw5FbUN7nFydhr0oRY3osVJQBHJTtUEaGYqhA==",
+        "shasum": "98e3679fbb2871f073f27d4b610f871f61f27fb2",
+        "tarball": "https://registry.npmjs.org/02-library-numbers/-/02-library-numbers-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 2762,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD3RYYeyLDu7TznFSqiXElJAzV3VgTVRECOdKzHlJ8r2gIgEVTDDVJ8sWZbRdzPM6ZV54Zgq4H6X0Sh5tIycoPXqFw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "surpass",
+        "email": "lianghaijiang-2005@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "surpass",
+            "email": "lianghaijiang-2005@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-library-numbers_1.0.0_1701356675925_0.007515009688296326"
+    },
+    "_hasShrinkwrap": false,
+    "deprecated": "Package no longer supported. Contact Support at https://www.npmjs.com/support for more info."
+}

@@ -1,0 +1,45 @@
+{
+    "name": "01ovo3",
+    "version": "2.0.5",
+    "description": "01ovo3",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "michaellopez835m"
+    },
+    "license": "ISC",
+    "_id": "01ovo3@2.0.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-rPgoZvFUyYoLaZkHw1tLoWtXVZP4nKTYOeJ/fb3l+8L1oAXOCUzrCKbmHeB1XZbxpOrd7/t56tWEpEEWy79Fnw==",
+        "shasum": "7e8d5a2a276d9b8390c5d3ed94738ba8082f23e5",
+        "tarball": "https://registry.npmjs.org/01ovo3/-/01ovo3-2.0.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 796,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCz1cmxQGw5WFylM8SYgYUpvi1YtTUaC69PvhLjc9yJyAIhALvv90jUUpgSRvahE6Uc8Dqb6bTawC68JTCdKpL7sNjp"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "michaellopez835m",
+        "email": "michaellopez835m@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "michaellopez835m",
+            "email": "michaellopez835m@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01ovo3_2.0.5_1683320767319_0.13138664533723965"
+    },
+    "_hasShrinkwrap": false
+}

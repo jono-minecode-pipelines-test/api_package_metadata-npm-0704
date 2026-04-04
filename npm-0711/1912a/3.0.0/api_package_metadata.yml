@@ -1,0 +1,48 @@
+{
+    "name": "1912a",
+    "version": "3.0.0",
+    "description": "",
+    "main": "one.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "1912a": "^2.0.0"
+    },
+    "_id": "1912a@3.0.0",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-Z7vJvtowRCuXv4qtYxpXwGubzjTMxySmpMVHf+U9Q8Az7I2RP8Nvh8G3JgWVIoCSGt7pV8E5+bxcRE2srVHvdw==",
+        "shasum": "3d4710ac36613d9e3d97d79b463dab01ea815693",
+        "tarball": "https://registry.npmjs.org/1912a/-/1912a-3.0.0.tgz",
+        "fileCount": 8,
+        "unpackedSize": 2647,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiEznuACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmolfQ/+PHRXxsmxkKr32hmRim7FlPpBbowUmAkX1BLlkP4Yf5CbKOVr\r\n+5gclTLGYikijsYFTXaOdqOxJ4EzHaVFR0kk8zpxxmLmOT0t006/iyo7zoN+\r\nkgyMKEbZN3+L1B3WShCe9vIAp7jBXcH5/Gq2esY4y84/x9XZGmtwG6OMkeD4\r\nGL7gaC9jdiMJwldlSVr9BoI0KIKqPXrkf2iE6/UzfW2yMfhzkpbzg7KhWqZw\r\n/tXpEFct9qlKlsJ5udPvnor9uv16zTCzffBKvVwNeFuh+ArpdrCC+HvgPGRa\r\nImlfxvRM1YUuJtj1OE95heD8wWDf9ZJ6vZpx2qR0bCaidxY3I1JWQKkjRn3Y\r\nAV88e1Xrt81O6bYKbUrnmXlgNOzOLZINpqtOVcCJSgGHBlcgy52j7Km8Gidc\r\nO1SS6OQOzUqf/Kc1jB/iN9Su4cXzMWy7SuVjgVpNp9pQbimWM6IBj9UXPzhU\r\nlH26VJ3ZjTRrSxklo2da4ZzwTicd6E1o7pQH6Se0KR7JXFhgrJGth4a74g6U\r\nQK6gpT/iV77G5LDy3MZal+5brZIkYj7mAhl+0QHebpYlo+gxN60FU4w0RzrC\r\ntlrBZ0vLx13MLhRpOFK+nO5JiTGxnfxyQV0Hr54k/ME8CfWo61MZWEzTnUTN\r\n93J6w0E/IOeyG+kLRdCcioh5fqAL6HOJT4Y=\r\n=WNLK\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEORYZEFj9strnsaKzBdca72t+6yn4WyHFlUX316oVcYAiEAudnfCXHoGbNygSIt/aSqIuocrI/JqdojC0QLQSEeBCE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "changlingping",
+        "email": "changlingping@126.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "changlingping",
+            "email": "changlingping@126.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1912a_3.0.0_1645427181812_0.12424390570575872"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "18aliza_atm_machine",
+    "version": "1.0.10",
+    "keywords": [],
+    "author": "",
+    "license": "MIT",
+    "_id": "18aliza_atm_machine@1.0.10",
+    "maintainers": [
+        {
+            "name": "alizasheikh",
+            "email": "alizasheikh.1224@gmail.com"
+        }
+    ],
+    "bin": {
+        "18aliza_atm_machine": "index.js"
+    },
+    "dist": {
+        "shasum": "356168c5c6b1b7bc28526349c02bf7077f67167e",
+        "tarball": "https://registry.npmjs.org/18aliza_atm_machine/-/18aliza_atm_machine-1.0.10.tgz",
+        "fileCount": 5,
+        "integrity": "sha512-HV+YShim+yvUMjMwp2NxJkk8MAbN064Wj7pGmRIKiMUIJYib91auEvCyvb6pKy5Vo959Iq/MW7SnJZz9ToSqaQ==",
+        "signatures": [
+            {
+                "sig": "MEUCIQD9KoFWGv7AyxBnK2ghZhZapKxmD9pHq6ZuaLM2/NFWQQIgQXgirLDSroI8OLzE3519UoHEGSTkIazO+RjaLGFBx0o=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 14980
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "alizasheikh",
+        "email": "alizasheikh.1224@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "inquire": "^0.4.8",
+        "inquirer": "^9.3.2",
+        "@faker-js/faker": "^8.4.1"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/18aliza_atm_machine_1.0.10_1720012381886_0.029269931851558573",
+        "host": "s3://npm-registry-packages"
+    }
+}

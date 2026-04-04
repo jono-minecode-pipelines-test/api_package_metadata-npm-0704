@@ -1,0 +1,51 @@
+{
+    "name": "1todolist",
+    "version": "1.0.0",
+    "main": "todolist.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.11"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.6"
+    },
+    "_id": "1todolist@1.0.0",
+    "gitHead": "329ca1ccb5d081e48e357983862102c8dd67f19a",
+    "_nodeVersion": "20.8.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-QA4rvjjjU28F2z2qhtzO1nhAszFDsSSb4pQcIF+z19T2S4/8KgrRJJmYiyndtqME5cGPVo0aRthSZaH0o01C1w==",
+        "shasum": "60b479f2e5532353dfc93fdf007a8c7dc8a27687",
+        "tarball": "https://registry.npmjs.org/1todolist/-/1todolist-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17378,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDSHqrQcKUY0zLe+1PpD2ootQIKGWhC7HBUjmSnx9Ln1gIgI9gpNMlBEZUAYW4ppD3BmwGHqiCueYiW6md/BAec7rs="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sulemanpervez",
+        "email": "sulemanpervaiz9324@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sulemanpervez",
+            "email": "sulemanpervaiz9324@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1todolist_1.0.0_1698598406083_0.7967624707752896"
+    },
+    "_hasShrinkwrap": false
+}

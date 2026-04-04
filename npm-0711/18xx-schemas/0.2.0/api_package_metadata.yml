@@ -1,0 +1,74 @@
+{
+    "name": "18xx-schemas",
+    "version": "0.2.0",
+    "description": "Schema files for 18xx-maker game and tile files",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/18xx-maker/18xx-schemas"
+    },
+    "author": {
+        "name": "Christopher Giroir",
+        "email": "kelsin@valefor.com"
+    },
+    "license": "MIT",
+    "scripts": {
+        "test": "ajv compile -s schemas/\\*.schema.json -r schemas/\\*.schema.json"
+    },
+    "bin": {
+        "18xx-schemas": "index.js"
+    },
+    "dependencies": {
+        "ajv": "^6.12.2",
+        "chalk": "^4.0.0",
+        "commander": "^5.1.0",
+        "glob": "^7.1.6"
+    },
+    "devDependencies": {
+        "ajv-cli": "^3.1.0",
+        "husky": ">=4",
+        "lint-staged": ">=10",
+        "prettier": "^2.0.5"
+    },
+    "husky": {
+        "hooks": {
+            "pre-commit": "lint-staged"
+        }
+    },
+    "lint-staged": {
+        "*.{js,css,md}": "prettier --write"
+    },
+    "licenseText": "MIT License\n\nCopyright (c) 2018 Christopher Giroir\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "_id": "18xx-schemas@0.2.0",
+    "dist": {
+        "shasum": "1cb593d908cf6a2dcc1104df30c090759555f937",
+        "integrity": "sha512-mc6y1Yh/0mvq5SVN/bVboEOFqL2K/B8kmO4KNZEu8+YfTWcdyDB2H54pgMwiNbzWI7EQAQdYW0yXU7bXHe0zKA==",
+        "tarball": "https://registry.npmjs.org/18xx-schemas/-/18xx-schemas-0.2.0.tgz",
+        "fileCount": 11,
+        "unpackedSize": 18203,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeq9WFCRA9TVsSAnZWagAAUFAQAIc21/7rZj4LrOKaKB6o\ns2MXqTavg9VgD7pztFy0yqVZ/LSZayPE7F4fcKkriFz2PLD5UWRRmOKRd4Jq\n7x+X4L3GLnBF4F8Cp9I2f3w/wmyUzYaoK4t1TDvMzDSgaxsWo5eJCNGov1k0\nrlKrqnhTu5WxDJxhg31zeNbN23aL/nYPJfs3wlmU1LIzHk/2QAHWQEEudTO7\nxeUakptHoQmgwROEfP38sya0LBD45+QkvrvJzo2e4zNLde+dfUmfF/1W68VM\n+TCveU3NktXbAt9K6HKlAkNGwswp+b6ehALkADCHb9KSliKJfiphuTqt8A4M\noMhqS6O0l2gJqjn2B2Mxs/tpaJVarOFZ2maPo25CTOy6CxGHpIuXdTzeEtpT\nQoERFjCMdUDmsd+E/zVUllufnGOwTLt80lPH+8F7WuLt/QvOatXne/mTHbev\n7bSSS79EC/cGzYSV6Wwceh9Fq0hUNWNS8s4V9T1fs5+jvTdAyjPsyl1Mpw27\no1ABVb7EJByyZDZn14TOxyLxH/aNyg8riM5nD+sQCKNVAWQ+GzRZuquxETmR\nRXWPteZjRfAbprtd8101bHOvfN6tXi3l0ZxH8J9rRO7dNMxtqpwQ7k0ZiLK7\n0Hf3To60DI57Wivw4iKGrBqHtwNFJxaLJNq9NhTwUTPPG8Xk849H2POm2OVX\ncOP2\r\n=SZVs\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAfA3jAZJamMUq2u7atsdRx8myy5dLEMmaSRdOyBk/e4AiB2irthKh5lrFCW4XZqTv03P3oIWgsz+Nr7bDeQ/axZoA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "kelsin",
+            "email": "kelsin@valefor.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "kelsin",
+        "email": "kelsin@valefor.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18xx-schemas_0.2.0_1588319621330_0.8164857000767671"
+    },
+    "_hasShrinkwrap": false,
+    "deprecated": "Moving to @18xx-maker/schemas"
+}

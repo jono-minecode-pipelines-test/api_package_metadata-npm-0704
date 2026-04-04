@@ -1,0 +1,45 @@
+{
+    "name": "17f9nh",
+    "version": "2.3.4",
+    "description": "17f9nh",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "brianyoung52jr"
+    },
+    "license": "ISC",
+    "_id": "17f9nh@2.3.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-LdIaLqPz2IKe3V64Hp84/K4/mfuMvWbs9UE05s39NLDFoWHRdx9U4wwtEm0a23GRBv2DzYBVdNa327bJf+rv1w==",
+        "shasum": "19b6c73ec111af5dd62f54ebc4fc542daf918c8c",
+        "tarball": "https://registry.npmjs.org/17f9nh/-/17f9nh-2.3.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 714,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDpuz81KhbTD2cbDd/gzUP3BlvCeKqzG41N+T4+ZSEXzAIhAMeno9sQmZfxP0Kb6oC33OchYmMSTThcOnzwwY0CQCNX"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "brianyoung52jr",
+        "email": "brianyoung52jr@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "brianyoung52jr",
+            "email": "brianyoung52jr@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17f9nh_2.3.4_1683448563706_0.22102256625834293"
+    },
+    "_hasShrinkwrap": false
+}

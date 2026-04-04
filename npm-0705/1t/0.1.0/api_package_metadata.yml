@@ -1,0 +1,63 @@
+{
+    "name": "1t",
+    "version": "0.1.0",
+    "description": "Ensures that only one instance of your module exists either serverside or in the browser.",
+    "main": "1t.js",
+    "scripts": {
+        "test": "tap test/*.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/thlorenz/1t.git"
+    },
+    "homepage": "https://github.com/thlorenz/1t",
+    "dependencies": {},
+    "devDependencies": {
+        "tap": "~0.4.3"
+    },
+    "keywords": [
+        "singleton",
+        "global",
+        "#ifndef",
+        "pragma"
+    ],
+    "author": {
+        "name": "Thorsten Lorenz",
+        "email": "thlorenz@gmx.de",
+        "url": "http://thlorenz.com"
+    },
+    "license": {
+        "type": "MIT",
+        "url": "https://github.com/thlorenz/1t/blob/master/LICENSE"
+    },
+    "engine": {
+        "node": ">=0.6"
+    },
+    "bugs": {
+        "url": "https://github.com/thlorenz/1t/issues"
+    },
+    "_id": "1t@0.1.0",
+    "dist": {
+        "shasum": "b3473f03c0a6b577e1f7a580501e472d81de756d",
+        "tarball": "https://registry.npmjs.org/1t/-/1t-0.1.0.tgz",
+        "integrity": "sha512-9iZSFce80YyQpUL/g7xxI4SEfzY1t9alMQlRyW8BwX0rULE7wg/ziTE4fpbUoepswJgIJyHMDlbDIJO4fPpzzQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD1v+gqMP1hrx58vXXkmf1cF8IuB4UMfrajeKXZvL+yJQIhANavH40fiucAI/uuEPFM7OaLYoZJO0njd/yYE1Yy9gWZ"
+            }
+        ]
+    },
+    "_from": ".",
+    "_npmVersion": "1.4.6",
+    "_npmUser": {
+        "name": "thlorenz",
+        "email": "thlorenz@gmx.de"
+    },
+    "maintainers": [
+        {
+            "name": "thlorenz",
+            "email": "thlorenz@gmx.de"
+        }
+    ]
+}

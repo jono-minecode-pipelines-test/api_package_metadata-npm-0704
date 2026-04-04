@@ -1,0 +1,71 @@
+{
+    "name": "1password",
+    "description": "Work With 1Password Keychains",
+    "version": "0.3.0",
+    "author": {
+        "name": "George Czabania",
+        "email": "george@czabania.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/stayradiated/onepasswordjs.git"
+    },
+    "bugs": {
+        "url": "http://github.com/stayradiated/onepasswordjs/issues"
+    },
+    "main": "js/keychain.js",
+    "bin": {
+        "onepass": "./bin/onepass"
+    },
+    "scripts": {
+        "test": "mocha -R spec -t 5000 tests"
+    },
+    "engines": {
+        "node": ">= 0.8.0"
+    },
+    "keywords": [
+        "onepassword",
+        "cloud",
+        "keychain"
+    ],
+    "dependencies": {
+        "commander": "^2.9.0",
+        "inquirer": "^3.0.1",
+        "lodash": "^4.17.4"
+    },
+    "devDependencies": {
+        "mocha": "^3.2.0"
+    },
+    "gitHead": "9b5b855952c1dda02283cc601e79fc870205a426",
+    "homepage": "https://github.com/stayradiated/onepasswordjs#readme",
+    "_id": "1password@0.3.0",
+    "_shasum": "5faf9139f0842020efbc485073ab253662c9a5e8",
+    "_from": ".",
+    "_npmVersion": "4.0.5",
+    "_nodeVersion": "7.4.0",
+    "_npmUser": {
+        "name": "stayradiated",
+        "email": "george@czabania.com"
+    },
+    "dist": {
+        "shasum": "5faf9139f0842020efbc485073ab253662c9a5e8",
+        "tarball": "https://registry.npmjs.org/1password/-/1password-0.3.0.tgz",
+        "integrity": "sha512-R6AW/i20PnCB/V1QqdjW7lRJ2dNFv+2tw2K3H0bOyreJb6DaYsfKcrLGzJX4qtwPwDpimZYybsGa8T91GD/e+g==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICzlVWA84DvbE5Gl4R1Qtwx+JL1Kq543NfX86f3ZmIlcAiEAoYOLKfXM5GyIrFcyAvdIhY7PyyyBlVEJxlOC5gI8Buk="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "stayradiated",
+            "email": "george@czabania.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/1password-0.3.0.tgz_1485651374205_0.3658749780151993"
+    }
+}

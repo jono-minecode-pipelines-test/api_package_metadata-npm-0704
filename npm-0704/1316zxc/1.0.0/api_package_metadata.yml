@@ -1,0 +1,46 @@
+{
+    "name": "1316zxc",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "ljw"
+    },
+    "license": "ISC",
+    "_id": "1316zxc@1.0.0",
+    "_nodeVersion": "10.16.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-qXsDtiK+xYdaHSK/dUO8yo/VGhM7JCnUqhtQCDQgpBL4SFm3RHxSO8T5O9/Y/DZ4/Jl+VPH1E7DAIkaUcw3aWw==",
+        "shasum": "20def382c6c0116bbb8bd3f024d98a0d33577f45",
+        "tarball": "https://registry.npmjs.org/1316zxc/-/1316zxc-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 963,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdG1JaCRA9TVsSAnZWagAAxIsP/A1dOf0uNNEbwa8ao4gD\njp3nT+JCjJhkDlRJE00ziUr/vxffzAynPbpWV7BpLXOo/43TyUP5L9fXti7I\n9QZHIHMWd4eg8nEPHGtj0oiKrIvQ0n/L3ap+MsDnob0fitfOQ9ub1Y1yrg84\nPjbEpUNlOdlJT1g8N7LDeD/ohEhfi9oOGdA07wCINoUqsj4ZgZOiKUusI6CF\neFCaB2UY3TP3525ERtknwlzcFlAsRdyXtwklGQn7BBgBWMJNsnfGFlt9n591\nrc6fVWkADKRgIAz2euty35Jnb0QlO9QYUwSLP+++i+l5Bz6lxKFpX8NQYH9U\nZW4qXw5Z9uNMnV5xfzeNl2QBG/fV+MxGap5ENHyaV8+IZqTYkisOfO0ItWD9\nffB98bdRxnvJbpOA/VU8RNWm9rl27peQcSFQk6Srs8IUjyWf2F825TcR3Og0\nMb7H5a/HIcs3QGWoN3A8hlHkxwYKcS4ejm9MPNEnQJ9DBac6sgDSiJaT0Opz\n7AXwS55apm3eSe/ZUS5BwQMb/ZK68g+svAZkgXl3jcWwXfLh3gP/JhydhP/I\nJwR6d+lqvWrFUzMmqcTco0dWFMcZWNsOYxCNA/pel3DDPjpcCfuVdfti7aK2\n7W+BlkqCdDFuQctiMHI1HwjYWycmVrLr5A+EOGWv6dxv6ztCFuqs5PVpSidL\nFHwb\r\n=IPxE\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCy5eQFG7TAjIFHsDKoCTVz4gRqed621fO3sb1dn6H7BAIgFb34/Dzz++zGyOkU3xJ2zoJKhgsgeYKEFNQRWVcYbCM="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jiumengren",
+            "email": "244398257@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "jiumengren",
+        "email": "244398257@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1316zxc_1.0.0_1562071642120_0.9902506981957937"
+    },
+    "_hasShrinkwrap": false
+}

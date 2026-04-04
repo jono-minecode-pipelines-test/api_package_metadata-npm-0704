@@ -1,0 +1,60 @@
+{
+    "name": "1password",
+    "description": "Work With 1Password Keychains",
+    "version": "0.1.1",
+    "author": {
+        "name": "George Czabania",
+        "email": "george@czabania.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/stayradiated/onepasswordjs.git"
+    },
+    "bugs": {
+        "url": "http://github.com/stayradiated/onepasswordjs/issues"
+    },
+    "main": "js/keychain.js",
+    "scripts": {
+        "test": "mocha --compilers coffee:coffee-script tests"
+    },
+    "engines": {
+        "node": ">= 0.8.0"
+    },
+    "keywords": [
+        "onepassword",
+        "cloud",
+        "keychain"
+    ],
+    "dependencies": {},
+    "devDependencies": {
+        "grunt": "~0.4.0",
+        "grunt-contrib-coffee": "~0.5.0",
+        "grunt-contrib-watch": "~0.3.1",
+        "mocha": "1.7.x",
+        "grunt-gluejs": "0.0.1"
+    },
+    "_id": "1password@0.1.1",
+    "dist": {
+        "shasum": "5074b990e8a0be2cac6273a76be7244ed45fb327",
+        "tarball": "https://registry.npmjs.org/1password/-/1password-0.1.1.tgz",
+        "integrity": "sha512-A4fggDgiUz0rP8WQ4D3qPg3/GYIzP5DhdilRLg3Xs9vRKvWmr+K4Pkmc7BLywhtsmtfQDS1ASQCXrist5wMl5w==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDcK4T4zEOf+DE4qFb+i4RktaVNr5n+Fz6maCSjAz/qBAiBIAPR4TXagc4O1lDL+Hv6B+ZavyqQJZI3lOtzQKX/CUA=="
+            }
+        ]
+    },
+    "_from": ".",
+    "_npmVersion": "1.2.14",
+    "_npmUser": {
+        "name": "stayradiated",
+        "email": "george@czabania.com"
+    },
+    "maintainers": [
+        {
+            "name": "stayradiated",
+            "email": "george@czabania.com"
+        }
+    ]
+}

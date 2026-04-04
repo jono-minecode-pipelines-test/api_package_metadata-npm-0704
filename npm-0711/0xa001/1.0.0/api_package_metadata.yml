@@ -1,0 +1,52 @@
+{
+    "name": "0xa001",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/y3zha/0xa001.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "0xa001@1.0.0",
+    "gitHead": "b3891e6279cb2264df8cb00a9e7fc69bf6bad936",
+    "bugs": {
+        "url": "https://github.com/y3zha/0xa001/issues"
+    },
+    "homepage": "https://github.com/y3zha/0xa001#readme",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-i8vtvAmdHyaRaOGt6Cjmsm1AK1W/LHs6nze08+QIgbtNal7rJKjHNaAtOCJGg/qxO+59mxwk0mtxyvSOC0O7Kw==",
+        "shasum": "5f86f1c6b7cbb29bb9b8acbdc688606de0a12263",
+        "tarball": "https://registry.npmjs.org/0xa001/-/0xa001-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 440,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEy2uHucg5hApjVZT0OPRJzo++zYUAIsp4R+lHrMyLsCAiEAzer9px6/Iio+hDSHejT9JqEaWlorE+eBoWLxdzlE2tM="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0xa001",
+        "email": "0xa001@skiff.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0xa001",
+            "email": "0xa001@skiff.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xa001_1.0.0_1711286929580_0.12023904582102651"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,46 @@
+{
+    "name": "100-vyigrysh-v-1xbet-ovdrkulw0",
+    "version": "1.0.0",
+    "description": "100-vyigrysh-v-1xbet-ovdrkulw0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "100-vyigrysh-v-1xbet-ovdrkulw0@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-bQHmLch3Mg1L7ksk1L2T0fBwqGslv+NbH2+s4a7k83q34dY4IcXOmumj4WdNuMiJNuF36OTlxR1OfeqbrXDmUw==",
+        "shasum": "c42ad39cbfae419dd2b8012a4c740d785cae0175",
+        "tarball": "https://registry.npmjs.org/100-vyigrysh-v-1xbet-ovdrkulw0/-/100-vyigrysh-v-1xbet-ovdrkulw0-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 5808,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGrRYpn9Jwj7xly9W9Jbm3ExTguR24RnbEMBhLHaY/kaAiEArAesOwe7sOlcg8suJN6IcEy/uCftiPdLQMV9m9SxKzk="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxEJACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmqf1g//QppFZDNru4mB/HhhFPdmpvSVsqFYZCWDywoKwdTqe8OENQsy\r\nKIl53OKXomp0sFLPXATuwC3d6H5MalJE+Az/91bQ7iQ/xqqQpP66srLCwOtA\r\n312GOF8BXHj5Gd5ti9DvzC1vHLHJV/5aWMJGXb2z5PenNC2kMo35Nbt5ZQSg\r\nZAdDHLT+XwO/wIQAiulaK8on6MRU3LsS8MRnvx5w32h4zRZ4Lh9/C/AWK/kp\r\ntrhFRWhdhwwI2eNXIrUQU3C8CBcciaRAe2oAjeVLCk588HVioAFWT4Yiw+K2\r\ngJmvN3bG//m8K3VUoe7GhFJ2suzyxmFYav4bnN1T1bn+XNb5mmD7lw60ziQD\r\nlCBluualoc2VwGT94M0eFHJJ11xHlFwRQLvoBMCA7xoSNUWecVj686cI+ecw\r\nvMSlntZvLjtulMtuMLcxwVFmm6lNjrfPd1Hf6vFroHShJFxTw+VDU15EVLE7\r\nqwFP0Lc+AIjecQssmZ/QFXSt3mSptaXZCjtDvwxCa8yytMRskaXmeenxIZJ6\r\n5yG4dzgCbvhS/eoeQhLAwpSNxK8eSp/zhz+NJorGbbhztljknyYwqc9uanoa\r\nyDI/uVu964FuO1UuvD9bjvvZZcLDWw5fid6FiNF7CMW6o4D5ZqT7Y0chZpG9\r\nQkgBqWHVLhm9/7gL/9XH3sAe5BGmem9glks=\r\n=UnWp\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "fswzwoucwbfj",
+        "email": "fswzwoucwbfj@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fswzwoucwbfj",
+            "email": "fswzwoucwbfj@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/100-vyigrysh-v-1xbet-ovdrkulw0_1.0.0_1682116873627_0.12190795755103778"
+    },
+    "_hasShrinkwrap": false
+}

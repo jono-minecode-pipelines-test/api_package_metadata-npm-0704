@@ -1,0 +1,71 @@
+{
+    "name": "1-sep-ui",
+    "version": "0.1.4",
+    "private": false,
+    "main": "./dist/sep-ui.umd.js",
+    "module": "./dist/sep-ui.mjs",
+    "exports": {
+        ".": {
+            "import": "./dist/sep-ui.mjs",
+            "require": "./dist/sep-ui.umd.js"
+        }
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "createLib": "vite build --mode createLib",
+        "dev:story": "histoire dev",
+        "build:story": "histoire build",
+        "preview": "histoire preview"
+    },
+    "dependencies": {
+        "vue": "^3.3.8",
+        "vue-tsc": "^2.0.13"
+    },
+    "devDependencies": {
+        "@histoire/plugin-vue": "^0.17.5",
+        "@vitejs/plugin-vue": "^4.4.1",
+        "autoprefixer": "^10.4.19",
+        "cssnano": "^6.1.2",
+        "histoire": "^0.17.5",
+        "postcss": "^8.4.38",
+        "rollup-plugin-css-only": "^4.5.2",
+        "rollup-plugin-postcss": "^4.0.2",
+        "tailwindcss": "^3.3.5",
+        "vite": "^4.5.0",
+        "vite-plugin-css-injected-by-js": "^3.5.0",
+        "vite-plugin-dts": "^3.8.3"
+    },
+    "_id": "1-sep-ui@0.1.4",
+    "_nodeVersion": "20.12.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-Ja5Uj51ur1Hwlnf/RikiKwszyL8qwbV0SQkQUm0FGSe1GC4GEthuLYy23R1vCnZRhw3Hrlzm49/hWf7qbsyUtQ==",
+        "shasum": "c5b6af02409130356b9fa4685db36a3fb1ba2a60",
+        "tarball": "https://registry.npmjs.org/1-sep-ui/-/1-sep-ui-0.1.4.tgz",
+        "fileCount": 3,
+        "unpackedSize": 4164,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFuK5lwfLkXmCcchb06euHQl33LvMFlsWGNehAImfyogAiB8dJO7i7mI24oWBS/LmgwXg99f8YnkdDLhrt8Z/d/PHw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "black_kraken",
+        "email": "chernigovsky108@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "black_kraken",
+            "email": "chernigovsky108@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-sep-ui_0.1.4_1713180543687_0.9210098038686572"
+    },
+    "_hasShrinkwrap": false
+}

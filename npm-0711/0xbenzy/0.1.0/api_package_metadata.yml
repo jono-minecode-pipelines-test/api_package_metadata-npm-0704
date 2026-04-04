@@ -1,0 +1,71 @@
+{
+    "name": "0xbenzy",
+    "version": "0.1.0",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^18",
+        "react-dom": "^18",
+        "next": "14.1.3"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "autoprefixer": "^10.0.1",
+        "postcss": "^8",
+        "tailwindcss": "^3.3.0",
+        "eslint": "^8",
+        "eslint-config-next": "14.1.3"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "main": "postcss.config.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rebahan149/0xbenzy.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/rebahan149/0xbenzy/issues"
+    },
+    "homepage": "https://github.com/rebahan149/0xbenzy#readme",
+    "_id": "0xbenzy@0.1.0",
+    "gitHead": "41cb6c61059363df39860fa90b047ea4a2597a68",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-J7KSVVLLgbx2iDQNPNXaF0QbImBo+St+USCQYRX72E5xtXE7830v9C9C9cmaj8DQWEIjX0gV2zeIHjZUCZYYqQ==",
+        "shasum": "f76aec2aba9f60ecded40f417b1ff20ef820ed30",
+        "tarball": "https://registry.npmjs.org/0xbenzy/-/0xbenzy-0.1.0.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38557,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDfc0oo78Y1brY455GoQcrwsWKE6/grcJIVZ57hXZBx1gIgQqPjIieggH08cPKXRgliB1sHFAfrRhcaia7YvpCvz8E="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xbenzy",
+        "email": "nakharom64@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xbenzy",
+            "email": "nakharom64@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xbenzy_0.1.0_1709841034807_0.16653303560538402"
+    },
+    "_hasShrinkwrap": false
+}

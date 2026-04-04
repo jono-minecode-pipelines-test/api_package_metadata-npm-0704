@@ -1,0 +1,54 @@
+{
+    "name": "1000-quote",
+    "version": "1.0.1",
+    "description": "",
+    "main": "banner.js",
+    "type": "module",
+    "bin": {
+        "1000-quote": "banner.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^20.5.6"
+    },
+    "dependencies": {
+        "node-banner": "^1.4.0"
+    },
+    "_id": "1000-quote@1.0.1",
+    "_nodeVersion": "18.16.1",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-xMkhQ3bjsoSea6TbKV+4KouJkb3ZXesJYwq0yhJDgO0aPcGe93YxN7KxWE7fhqDUH5p5h/MTMOb0okJeRBc08g==",
+        "shasum": "74726fdac2db0660b4dcb49e28dab573daf891f6",
+        "tarball": "https://registry.npmjs.org/1000-quote/-/1000-quote-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13062,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBpn9qLbH+O7bdG7KY8sGN44SoduAecxnPaSHL41AuDgAiEAv0lpfIJzW13U7T7mjAl9jBjEkyML+mGXaLI2Kzccp/s="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "worldofcoder",
+        "email": "muskaanwaseem27@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "worldofcoder",
+            "email": "muskaanwaseem27@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1000-quote_1.0.1_1692968323622_0.5140331377447998"
+    },
+    "_hasShrinkwrap": false
+}

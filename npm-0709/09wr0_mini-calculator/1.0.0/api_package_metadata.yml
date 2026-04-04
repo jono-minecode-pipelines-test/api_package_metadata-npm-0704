@@ -1,0 +1,55 @@
+{
+    "name": "09wr0_mini-calculator",
+    "version": "1.0.0",
+    "description": "\"# simple-calculator\"",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "09wr0_mini-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "09wr0_mini-calculator@1.0.0",
+    "gitHead": "c0e23e1765132030f8b7829be1213af820f44a90",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-zbhEuV+Q4gsWTiwUPc+v1T4Mywq2pPlM9h+L1UNUlBK8uqPhEP4qfgHCufMB2E509IiWQW/YrvoDuvbp2/UoZw==",
+        "shasum": "7e1507ec3aa6fc077bd3d2dead10376d4cf739d0",
+        "tarball": "https://registry.npmjs.org/09wr0_mini-calculator/-/09wr0_mini-calculator-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14856,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEoqyHfwNQArjP4NSpA72Yi0j7T87LFzE8GJCheqPqbwAiBO+hOyqZAqqKbC5+WkDlKI368908vMHTd5GK1U97ozIA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rabiasohail",
+        "email": "rabiasohail1209@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rabiasohail",
+            "email": "rabiasohail1209@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/09wr0_mini-calculator_1.0.0_1710875523802_0.2906920583683623"
+    },
+    "_hasShrinkwrap": false
+}

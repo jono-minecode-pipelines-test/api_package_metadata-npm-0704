@@ -1,0 +1,64 @@
+{
+    "name": "07.learn_cli",
+    "version": "1.0.0",
+    "description": "- \u81ea\u5b9a\u4e49\u7ec8\u7aef\u547d\u4ee4\r     \u5165\u53e3\u6587\u4ef6 index.js\uff0c\u4e14\u5176\u4e0a\u914d\u7f6e\u8fd0\u884c\u73af\u5883 #!\uff1b\r     npm init \u521d\u59cb\u5316npm\u73af\u5883\uff1a\u751f\u6210package.json\u6587\u4ef6\uff0c\u540c\u65f6\u5728bin\u5c5e\u6027\u4e0b\u914d\u7f6e\u7ec8\u7aef\u547d\u4ee4\uff1b",
+    "main": "index.js",
+    "bin": {
+        "why": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "teddyelder",
+        "vue"
+    ],
+    "author": {
+        "name": "teddyelder"
+    },
+    "license": "MIT",
+    "homepage": "https://gitee.com/codingdream123123",
+    "repository": {
+        "type": "git",
+        "url": "https://gitee.com/codingdream123123"
+    },
+    "dependencies": {
+        "commander": "^9.2.0",
+        "download-git-repo": "^3.0.2",
+        "ejs": "^3.1.7",
+        "open": "^8.4.0"
+    },
+    "_id": "07.learn_cli@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-jwnS+nh+MpmOBAK+T490Vup9RXzr41zx9k7wSLitUDJCuR8nnM1rytYpVHfud2R+CD4qJY8uzJAvZ8NkV/qeoA==",
+        "shasum": "65b1ff136c969f1c3f57be329f227424460b4a1d",
+        "tarball": "https://registry.npmjs.org/07.learn_cli/-/07.learn_cli-1.0.0.tgz",
+        "fileCount": 13,
+        "unpackedSize": 9293,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDFQgfOZEWfLwttpjTvBGDgpP65ykLQhvnw+B+shZbq6AIhAP0JW0CoaBnuGV+bM6arHPyKQKo+1ITPPv4e9hfoPI/D"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJicKLNACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqHhw/+KHQVLotnjYJRUzBZIs5qt5Q0xjBzFQ807+8tpzURtF7wNp6K\r\nWVmQxJ3nbiuywGgbl8IrDcM0+E9IJPryGiBBGsPG5LHDN0RteFinjQ/Rg3KG\r\n7OAk23oGPlDCknOHUTHerd1inWfewAbbS/5OX6731gGad8wirJ5bMTE96Dfg\r\nUN/giUArkuAK9dMdwZHCl9KPmjauzQkrOaF8+RXgaD1mFqOm32q7u+YzV7H3\r\n6AXhPPLGrX4UwJuMso0LXJTQGdj+iDVuQqhyRwSHGTmnCMzfWYW/LRh9Z/ZH\r\neR51y4Bekt5nfMYDcXeTAMKcT+ln18Pqa24HYusFhFsbfs3slKgrZL26Lmgm\r\nWwgag5rh+QHv1aatLWPije5WnHZemAzAUedznAl69sagOGR1LyqSzQLdO/AI\r\n7nvAIciC/cMNWdwkbrW4WgKxW/jv73vfylGBK/cdAWl4b35p4DFDEshD6oh5\r\nLmoc6G/Wis0+losMEmT5d4rF898qd/d2iK43qiOMdUIK7gl2vGC4QmlfxRro\r\nq1HLZsM+4MNp2esepbjcvM9wqjNxp8nsXeEuIupgxGBbqzFa3X2k4UdvK4Zj\r\nflYSzEJngYjUW4Mpqfu5l5GJq7IrmGY8olcivQfCa5q9+F9vf0X99MZT11Nx\r\nmsk1Nc5ajBsYjnOozDilZGmg/0zonS+HnII=\r\n=hV4o\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "teddyelder",
+        "email": "2264421672@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "teddyelder",
+            "email": "2264421672@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07.learn_cli_1.0.0_1651548876975_0.9671813840775225"
+    },
+    "_hasShrinkwrap": false
+}

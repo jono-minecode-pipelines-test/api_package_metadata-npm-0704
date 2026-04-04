@@ -1,0 +1,81 @@
+{
+    "name": "0811-test",
+    "version": "0.1.1",
+    "scripts": {
+        "serve": "vue-cli-service serve",
+        "build": "vue-cli-service build",
+        "lint": "vue-cli-service lint"
+    },
+    "dependencies": {
+        "commander": "^9.4.0",
+        "core-js": "^3.8.3",
+        "vue": "^3.2.13"
+    },
+    "devDependencies": {
+        "@babel/core": "^7.12.16",
+        "@babel/eslint-parser": "^7.12.16",
+        "@vue/cli-plugin-babel": "~5.0.0",
+        "@vue/cli-plugin-eslint": "~5.0.0",
+        "@vue/cli-service": "~5.0.0",
+        "eslint": "^7.32.0",
+        "eslint-plugin-vue": "^8.0.3"
+    },
+    "eslintConfig": {
+        "root": true,
+        "env": {
+            "node": true
+        },
+        "extends": [
+            "plugin:vue/vue3-essential",
+            "eslint:recommended"
+        ],
+        "parserOptions": {
+            "parser": "@babel/eslint-parser"
+        },
+        "rules": {}
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead",
+        "not ie 11"
+    ],
+    "bin": {
+        "mytest": "bin/test.js"
+    },
+    "gitHead": "e1f4b78d10611988934d97e9baf8cdc7659e99a8",
+    "description": "## Project setup ``` npm install ```",
+    "_id": "0811-test@0.1.1",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-53nLunyaq2Zs/OZNUjp+kD3ND8XxU7uDttXSMkhmqNobwz5B7R1fExgR3AZZflzP5xrqjCUiE4pD6AQJSSp3TQ==",
+        "shasum": "358b159b12a4a9bec517d9b63d56cb74e23bfce4",
+        "tarball": "https://registry.npmjs.org/0811-test/-/0811-test-0.1.1.tgz",
+        "fileCount": 12,
+        "unpackedSize": 16427,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCPZTLj/JrQXquqnsMi5CHdY1P2gl/ieWiXDmHh41ecUAIhALUtGK1ms6es4YfOCBwGr/rm/v4U9sEQi8MNRzahHRQ+"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi9xWXACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmp2Uw/+MVvq1HyymiCeQUB6XLXDFxCnYTg1vWur032N7wkCMxurk7Xv\r\n9uqdE3nF5X+YWUL7G7RDbIGXT1+0Qx+sUxrfL2FhH1OwBSkEc4Kq+wIEm6SS\r\n5giOgUKY+LAwVqcQEiucu4w4ALxU912okY4+1CR551S6NrccvgIbRlNN6oQZ\r\neavElwirjgL+H8wh+r4Vh4HN5pCVY9ffuCpbhkqy5DvJfiVdPuvwt1isE/u/\r\nlBd807JB63W78Fga42ZGA7cU/rih6rldzmmQOlaft2jL00zpDa1YuFTQ9hsm\r\n9EzXZYDQBkMbu7tdthGafxOfC7+BufELY0RJPJsqdapPH2pjHNadSEYRjl44\r\nsaRx8S8EVQA9i6EIQk0RqDgwQxPfIOYNs3xM0+p1dZ9Rlvu0TnvZil/d4blp\r\n5QLtc3e76o1TzoC10wSsd63WH/S/Bx65SS5upG7g/fUs/5B/OK/GV2dVTv40\r\nbs8rsgLieSIhrKmqmuX3Zdu/Qdm6okne1ONNJwq4aatqFe81bIuYddphZiCX\r\n1W0ll5lsqV0Xs/fozLaOa8U7kOq+JP4w/7yFt2Fw52HJHWnGf8HWPE9xeAL9\r\n9N1BbhAWN7yYL+RCgMr7MTiaucUOza7nV/dlDN7CMt/u/1g0Uu9XQTuQ7//f\r\niQqBsaPcJkAztvXrno6ETEAGrv/vDtBvX6g=\r\n=0pma\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "hi-zhi",
+        "email": "zhiyunpeng_ok@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hi-zhi",
+            "email": "zhiyunpeng_ok@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0811-test_0.1.1_1660360087487_0.13944068781469143"
+    },
+    "_hasShrinkwrap": false
+}

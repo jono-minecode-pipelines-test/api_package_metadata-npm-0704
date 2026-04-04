@@ -1,0 +1,53 @@
+{
+    "name": "07_adventure_game-by-wajid",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "07_adventure_game-by-wajid": "game.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "07_adventure_game-by-wajid@1.0.0",
+    "gitHead": "a99267e0cd7058dd87225ca7b9ec5830fe3bca0e",
+    "_nodeVersion": "18.18.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-Ta9aUTi34/8RuxgZKCC5npn5TvV0FU5C9Yzaj5VBJ5Mtpv5R9k268ghRuDPpvBTSw53wEN6Yigu6d3GrIJPDNQ==",
+        "shasum": "38695b8661bc89f8534b2e35e7f7fc88eff34e93",
+        "tarball": "https://registry.npmjs.org/07_adventure_game-by-wajid/-/07_adventure_game-by-wajid-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 20309,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDYuHYEi4N+lDfmPLYdaTGzFq/Onv6vK7yxpsI+m742cAIgKmdp+GAEXuf13rPHiqdbz81mPgroS7pkbTlEmgTtWkw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wajidali11",
+        "email": "wajidmaitlo124@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wajidali11",
+            "email": "wajidmaitlo124@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07_adventure_game-by-wajid_1.0.0_1716916275412_0.7831481263535871"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "06-dutur_utils",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "06-dutur_utils@1.0.0",
+    "_nodeVersion": "16.18.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-j7VMG/zPUg43uA9KlXYDJ6gAWP2kXXsrQcBTDe706S1EF63Q4B4IjJlqy66WfoPaQIiVFV8LcK/+KyY8KHYSPA==",
+        "shasum": "8c849c7cf28ce741cb8c5a5ec359f7a699b40650",
+        "tarball": "https://registry.npmjs.org/06-dutur_utils/-/06-dutur_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 546,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDhK7gvhxMEzNEhkT/ofFc4SdIAQwBG+3bWiSEPBlUXHgIhAJxR+ZzbOCpfIOAacWawtK4v/ZiS/Lux+zNZSSJuHwZA"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjVfNYACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqbkQ//QPFg14eSe/uVuI/ICcYFbUF7zvNOaS0nMbFT0E0rpP5jPAOG\r\nBClWeU52suqDVMHEWZmW6pduavew73bf+HsavSz7mU0+V0gcRzxn+7X9A7It\r\n62qYq8LhozIWSaGAOnIg07DI126wfi0NJZ0XRj6FN8vzzc+m6obxZla6mIDs\r\nY0qaG7b+VHzvrkrw7ht3ek23CrpHX8X7JzN2xK+17lvMStmQP1Sasa56s3CW\r\ncFdPL45Rmv5C0INKEsTmpTHgV+UvL1Kv2lnQjyWyUakIk4ymtP2MwE78uy7Z\r\ngR+itdOmn4+nuBEhJ/Ms/Iu9/nMCXAV1NcyJBueUxRVt/g/KyetEUFvZSwHx\r\n/0R0nv3xdiKY97fRpK98AiIFixNT2fPkOhNj1Tuz/vPHMxupy8V+uUXhdt8q\r\nt1k2ZG9S+q3gDEwQA1+t7ZuMui49JEITzwNH6bpgWzvrcSByr7/kvJJ+HPtR\r\nKhKrPKT5g5fPV2rwPkj6PIHdZseEKGhKrb+wVy9wBvvPH4If2wyZJy4jiIRw\r\nCSdBOc96DQtmN3BSH4futM+Vnk8IB53wL0cyzPbvb7te69LOq6qVALnzBWmz\r\ntHRoX1mFf30SBiWkcs1/149aWJdVEFjDIS1VTlBQ89uhZvmHujoPKA81gLSo\r\nweXoCLX6Tjs405AoSpz0ythxXDGWqUbUe+U=\r\n=cNKM\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "dutur",
+        "email": "1813180911@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dutur",
+            "email": "1813180911@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06-dutur_utils_1.0.0_1666577239869_0.8173253542525045"
+    },
+    "_hasShrinkwrap": false
+}

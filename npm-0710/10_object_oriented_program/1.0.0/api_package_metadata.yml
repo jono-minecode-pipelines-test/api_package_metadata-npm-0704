@@ -1,0 +1,47 @@
+{
+    "name": "10_object_oriented_program",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "10_object_oriented_program": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "10_object_oriented_program@1.0.0",
+    "_nodeVersion": "20.12.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-fikGSXuqtQ8sXgQwCsk8DBW1Apa+sWTRQW1Hkna/j3Q8RAObghN+ko6iqxbPDDFWe/eaXH23jIWlvGbAjrwj/Q==",
+        "shasum": "b26a9122c204d0bdd766fc8d609469ba380c8e71",
+        "tarball": "https://registry.npmjs.org/10_object_oriented_program/-/10_object_oriented_program-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16312,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC/CTbmQILGN+71JOa4StBOI7De07xUNPONPa4yb9GCaAIgViHCMp88TSozhFP22nZJIRi0+hLYPFK1S3DVhUNbZuM="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "codewithkhan",
+        "email": "faiz_90@ymail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10_object_oriented_program_1.0.0_1719694868651_0.92928877184673"
+    },
+    "_hasShrinkwrap": false
+}
